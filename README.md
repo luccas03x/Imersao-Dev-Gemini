@@ -29,10 +29,6 @@ Cada pasta guarda o projeto do jeito que ele ficou no fim da aula, e a raiz do r
 - Cartão para cada resultado, com descrição e link para a Wikipédia.
 - Aviso quando a busca está vazia ou não encontra nenhum atleta.
 
-## ▶️ Como executar
-
-Não precisa instalar nada. Abra o `index.html` (da raiz ou de qualquer aula) no navegador, ou use a extensão **Live Server** do VS Code, como nas aulas.
-
 ## 🛠️ Tecnologias
 
 - HTML
