@@ -29,20 +29,6 @@ Cada pasta guarda o projeto do jeito que ele ficou no fim da aula, e a raiz do r
 - Cartão para cada resultado, com descrição e link para a Wikipédia.
 - Aviso quando a busca está vazia ou não encontra nenhum atleta.
 
-## 📂 Onde está o código
-
-```
-index.html      página final
-style.css       estilos
-dados.js        lista de atletas
-app.js          função de busca
-aula-01-.../    index.html, style.css
-aula-02-.../    index.html, style.css, app.js
-aula-03-.../    index.html, style.css, app.js, dados.js
-aula-04-.../    index.html, style.css, app.js, dados.js
-aula-05-.../    mesmos arquivos da raiz
-```
-
 ## ▶️ Como executar
 
 Não precisa instalar nada. Abra o `index.html` (da raiz ou de qualquer aula) no navegador, ou use a extensão **Live Server** do VS Code, como nas aulas.
